@@ -34,7 +34,7 @@ The fusion reactor uses deuterium to produce energy.
 
 Solar satellites are simple platforms of solar cells, located in a high, stationary orbit. They gather sunlight and transmit it to the ground station via laser. A solar satellite produces \[xx-yy] energy on this planet.
 
-# Crawler
+# [[Crawler]]
 
 Crawlers increase the production of metal, crystal and Deuterium on their tasked planet each by 0.02%, 0.02% and 0.02% respectively. As a collector, production also increases. The maximum total bonus depends on the overall level of your mines.
 
