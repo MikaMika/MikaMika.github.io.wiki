@@ -20,7 +20,7 @@
   * Planet's [[Lifeforms]]
   * Player's [[Class]]
   * [[Alliance Class]]
-* [[Menu side]]
+* [[Menu sidebar]]
   * a
 * [[Menu footer]]
   * a
