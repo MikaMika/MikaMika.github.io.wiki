@@ -1,15 +1,15 @@
 # Main content
-* [[Construction]]:
+* [[Construction]]
   * [[Resource buildings]]
   * [[Facility buildings]]
   * [[Moon]]
   * [[Lifeform Buildings]]
-* [[Research]]:
+* [[Research]]
   * [[Basic research]]
   * [[Advanced researches]]
   * [[Drive research]]
   * [[Combat research]]
-* [[Ships]]:
+* [[Ships]]
   * [[Combat ships]]
   * [[Civil ships]]
 * [[Defence]]
